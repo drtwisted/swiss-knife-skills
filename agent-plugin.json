@@ -1,0 +1,20 @@
+{
+  "name": "swiss-knife-skills",
+  "displayName": "Swiss Knife Skills",
+  "version": "0.1.0",
+  "description": "Portable multi-harness agent skills and deterministic tooling for Claude Code, OpenCode, Codex, and Antigravity CLI.",
+  "author": {
+    "name": "Swiss Knife Skills Maintainers"
+  },
+  "license": "MIT",
+  "targets": [
+    "claude-code",
+    "opencode",
+    "codex",
+    "antigravity"
+  ],
+  "capabilities": [
+    "skills",
+    "rules"
+  ]
+}
