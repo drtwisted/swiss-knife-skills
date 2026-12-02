@@ -1,0 +1,7 @@
+{
+  "name": "swiss-knife-skills",
+  "version": "0.1.0",
+  "description": "Portable multi-harness agent skills and deterministic tooling for Claude Code, OpenCode, Codex, and Antigravity CLI.",
+  "type": "module",
+  "main": ".opencode/plugins/swiss-knife-skills.js"
+}
