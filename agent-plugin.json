@@ -7,6 +7,8 @@
     "name": "Swiss Knife Skills Maintainers"
   },
   "license": "MIT",
+  "homepage": "https://github.com/drtwisted/swiss-knife-skills",
+  "repository": "https://github.com/drtwisted/swiss-knife-skills",
   "targets": [
     "claude-code",
     "opencode",
