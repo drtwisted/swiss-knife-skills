@@ -45,4 +45,4 @@ python3 skills/scaffolding-agent-plugins/scripts/package_codex.py --root . --che
 
 ## License
 
-[MIT](./LICENSE)
+[Apache-2.0](./LICENSE)
